@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mits Student Portal</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!--sidebar-->
+        <aside>
+            <h2>MITS Student Portal</h2>
+            <ul>
+
+                <li onclick="showPage('home')">🏠 Home</li>
+
+                <li onclick="showPage('profile')">👤 Profile</li>
+
+                <li onclick="showPage('courses')">📚 Courses</li>
+
+                <li onclick="showPage('attendance')">📅 Attendance</li>
+
+                <li onclick="showPage('exams')">📝 Exams</li>
+
+                <li onclick="showPage('results')">📊 Results</li>
+
+                <li onclick="showPage('settings')">⚙ Settings</li>
+
+                <li onclick="showPage('about')">ℹ About</li>
+
+                <li onclick="showPage('contact')">📞 Contact</li>
+
+            </ul>
+
+        </aside>
+        <main>
+            <header>
+
+                <h2>Student Dashboard</h2>
+
+                <button onclick="logout()">Logout</button>
+
+            </header>
+            <!-------home------>
+            <section id="home" class="page">
+
+                <h2>Welcome, Suresh 👋</h2>
+
+                <!---- Dashboard Section----->
+                <div class="cards">
+                    <div class="card">
+                        <h3>Courses</h3>
+                        <p>Total Courses: 6</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Attendance</h3>
+                        <p>Attendance: 85%</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>CGPA</h3>
+                        <p>Current CGPA: 8.9</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Exams</h3>
+                        <p>Upcoming Exams: 3</p>
+                        <p>Completed Exams: 3</p>
+                    </div>
+
+                    <!-- <div class="card">
+                        <h3>Today's Schedule</h3>
+                        <p>9:30 Am - Digital Electronics</p>
+                        <p>10:45 Am - VLSI Design</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Announcements</h3>
+                        <p>Exam Starts Aug 15</p>
+                        <p>Workshop opened</p>
+                    </div> -->
+                </div>
+
+            </section>
+
+            <!---- Profile Section ----->
+
+            <section id="profile" class="page">
+
+                <h1>Profile</h1><br>
+
+                <div class="box">
+                    <h2>Personal Information :</h2>
+                    <br>
+                    <img src="Student_Photo.jpg" alt="Student Profile Photo" width="150" height="150">
+
+                    <p>
+                        <strong>Name:</strong> Suresh
+                    </p>
+
+                    <p>
+                        <strong>Roll No:</strong> 123456789
+                    </p>
+
+                    <p>
+                        <strong>Branch:</strong> ECE
+                    </p>
+
+                    <p>
+                        <strong>Email:</strong> suresh@gmail.com
+                    </p>
+                    <br>
+                    <h2>Academic Information :</h2>
+
+                    <p>
+                        <strong>Year:</strong> 3rd year
+                    </p>
+
+                    <p>
+                        <strong>CGPA:</strong> 8.9<br>
+                    </p>
+
+                    <p>
+                        <strong>Semester :</strong> 6
+                    </p>
+                </div>
+
+            </section>
+
+            <!-- Courses Section -->
+
+            <section id="courses" class="page">
+
+
+                <h2>Semester Information</h2><br>
+                <div class="table-container">
+                <table border="1" cellpadding="10">
+
+                    <tr>
+                        <td><b>Branch</b></td>
+                        <td>Electronics and Communication Engineering</td>
+                    </tr>
+
+                    <tr>
+                        <td><b>Semester</b></td>
+                        <td>7th Semester</td>
+                    </tr>
+
+                    <tr>
+                        <td><b>Academic Year</b></td>
+                        <td>2025 - 2026</td>
+                    </tr>
+
+                    <tr>
+                        <td><b>Total Courses</b></td>
+                        <td>6</td>
+                    </tr>
+
+                    <tr>
+                        <td><b>Total Credits</b></td>
+                        <td>21</td>
+                    </tr>
+
+                </table>
+                </div>
+
+                <br><br>
+
+                <h2>Courses</h2><br>
+                <div class="table-container">
+                <table border="1" cellpadding="5">
+
+                    <tr>
+
+                        <th>Subject</th>
+
+                        <th>Faculty</th>
+
+                        <th>Credits</th>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>VLSI Design</td>
+
+                        <td>Dr. Kumar</td>
+
+                        <td>4</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Java Programming</td>
+
+                        <td>Mr. Rahul</td>
+
+                        <td>3</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Digital Electronics</td>
+
+                        <td>Dr. Sharma</td>
+
+                        <td>4</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Communication Systems</td>
+
+                        <td>Mr. Arjun</td>
+
+                        <td>3</td>
+
+                    </tr>
+
+                    <tr>
+                        <td>Embedded Systems</td>
+
+                        <td>Dr. Mehta</td>
+
+                        <td>4</td>
+                    </tr>
+
+                    <tr>
+                        <td>Radar Engineering</td>
+
+                        <td>Dr. jaswanth</td>
+
+                        <td>3</td>
+                    </tr>
+
+                </table>
+                </div>
+                <br><br>
+
+                <h2>Upcoming Assignments</h2><br>
+                <div class="table-container">
+                <table border="1" cellpadding="10">
+
+                    <tr>
+                        <th>Subject</th>
+                        <th>Assignment</th>
+                        <th>Due Date</th>
+                    </tr>
+
+
+                    <tr>
+                        <td>VLSI Design</td>
+                        <td>CMOS Design Report</td>
+                        <td>20 July 2026</td>
+                    </tr>
+
+
+                    <tr>
+                        <td>Java Programming</td>
+                        <td>OOP Project</td>
+                        <td>25 July 2026</td>
+                    </tr>
+
+
+                    <tr>
+                        <td>Embedded Systems</td>
+                        <td>Microcontroller Task</td>
+                        <td>30 July 2026</td>
+                    </tr>
+
+
+                </table>
+                </div>
+
+            </section>
+
+            <!-- Attendance -->
+
+            <section id="attendance" class="page">
+                <h1>Attendance</h1>
+                <br>
+
+                <p>VLSI Design</p>
+                <progress value="90" max="100"></progress>
+
+                <br>
+
+                <p>Java Programming</p>
+                <progress value="84" max="100"></progress>
+                <br>
+
+                <p>Digital Electronics</p>
+                <progress value="87" max="100"></progress>
+                <br>
+
+                <p>Communication System</p>
+                <progress value="80" max="100"></progress>
+                <br>
+
+                <p>Embedded System</p>
+                <progress value="74" max="100"></progress>
+                <br>
+
+                <p>Radar Engineering</p>
+                <progress value="83" max="100"></progress>
+                <br><br>
+
+                <h2>Attendance Overview</h2><br>
+                <div class="table-container">
+                <table border="1" cellpadding="10">
+                    <tr>
+                        <td><b>Overall Attendance</b></td>
+                        <td>85%</td>
+                    </tr>
+
+
+                    <tr>
+                        <td><b>Total Classes</b></td>
+                        <td>320</td>
+                    </tr>
+
+
+                    <tr>
+                        <td><b>Classes Attended</b></td>
+                        <td>272</td>
+                    </tr>
+
+
+                    <tr>
+                        <td><b>Classes Missed</b></td>
+                        <td>48</td>
+                    </tr>
+
+
+                    <tr>
+                        <td><b>Required Attendance</b></td>
+                        <td>75%</td>
+                    </tr>
+
+                </table>
+                </div>
+                <br><br>
+                <h2>Subject Wise Attendance</h2><br>
+                <div class="table-container">
+                <table border="1" cellpadding="10">
+
+                    <tr>
+
+                        <th>Subject</th>
+                        <th>Total Classes</th>
+                        <th>Attended</th>
+                        <th>Percentage</th>
+                        <th>Status</th>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>VLSI Design</td>
+                        <td>50</td>
+                        <td>45</td>
+                        <td>90%</td>
+                        <td>Good</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Java Programming</td>
+                        <td>45</td>
+                        <td>38</td>
+                        <td>84%</td>
+                        <td>Good</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Digital Electronics</td>
+                        <td>55</td>
+                        <td>48</td>
+                        <td>87%</td>
+                        <td>Good</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Communication System</td>
+                        <td>40</td>
+                        <td>32</td>
+                        <td>80%</td>
+                        <td>Good</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Embedded System</td>
+                        <td>35</td>
+                        <td>26</td>
+                        <td>74%</td>
+                        <td>Need Improvement</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Radar Engineering</td>
+                        <td>30</td>
+                        <td>25</td>
+                        <td>83%</td>
+                        <td>Good</td>
+
+                    </tr>
+                </table>
+                </div>
+                <br><br>
+
+
+            </section>
+
+            <!-- Exams Section -->
+            <section id="exams" class="page">
+
+                <h1>Exams</h1>
+                <br>
+                <div class="cards_1">
+                    <div class="card_1">
+                        <h2>Exam Information</h2><br>
+                        <p><strong>Exam Type :</strong> Semester End Examination</p>
+                        <p><strong>Semester :</strong> 7th Semester</p>
+                        <p><strong>Branch :</strong> Ece</p>
+                        <P><strong>Exam Mode :</strong> Offline</P>
+                    </div>
+                </div>
+                <br>
+
+                <h2>Exam Timetable</h2>
+                <br>
+                <div class="table-container">
+                <table border="1">
+
+                    <tr>
+
+                        <th>Subject</th>
+
+                        <th>Date</th>
+
+                        <th>Time</th>
+
+                        <th>Marks</th>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>VLSI Design</td>
+
+                        <td>12 July 2026</td>
+
+                        <td>10:00 AM</td>
+
+                        <td>100</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Java Programming</td>
+
+                        <td>15 July 2026</td>
+
+                        <td>2:00 PM</td>
+
+                        <td>100</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Digital Electronics</td>
+
+                        <td>20 July 2026</td>
+
+                        <td>10:00 AM</td>
+
+                        <td>100</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Communication Systems</td>
+
+                        <td>23 July 2026</td>
+
+                        <td>10:00 AM</td>
+
+                        <td>100</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Embedded Systems</td>
+
+                        <td>25 July 2026</td>
+
+                        <td>10:00 AM</td>
+
+                        <td>100</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Radar Engineering</td>
+
+                        <td>27 July 2026</td>
+
+                        <td>10:00 AM</td>
+
+                        <td>100</td>
+
+                    </tr>
+
+                </table>
+                </div>
+                <br>
+
+                <h2>Exam Status</h2>
+                <br>
+
+                
+                    
+                    <p>
+                        <strong>Completed Exams:</strong> 3
+                    </p>
+
+
+
+                    <p>
+                        <strong>Upcoming Exams:</strong> 3
+                    </p>
+            
+                
+            
+
+            </section>
+
+            <!-- Results Section -->
+
+            <section id="results" class="page">
+                <h1>Results</h1>
+                <br>
+
+                <h2>Semester Marks</h2>
+                <br>
+                <div class="table-container">
+                <table border="1">
+
+                    <tr>
+
+                        <th>Subject</th>
+
+                        <th>Marks</th>
+
+                        <th>Grade</th>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>VLSI Design</td>
+
+                        <td>90</td>
+
+                        <td>A+</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Java Programming</td>
+
+                        <td>85</td>
+
+                        <td>A</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Digital Electronics</td>
+
+                        <td>88</td>
+
+                        <td>A</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Communication Systems</td>
+
+                        <td>81</td>
+
+                        <td>A</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Embedded System</td>
+
+                        <td>83</td>
+
+                        <td>A</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Radar Engineering</td>
+
+                        <td>82</td>
+
+                        <td>A</td>
+
+                    </tr>
+
+                </table>
+                </div>
+                <br>
+
+                <h2>Overall Performance</h2>
+                <br>
+
+                <div class="result-card">
+                    <p>
+                        <strong>CGPA:</strong> 8.5
+                    </p>
+                    <br>
+                    <p>
+                        <strong>Status:</strong> Passed
+                    </p>
+                </div>
+
+            </section>
+            <!-- Settings Section -->
+
+            <section id="settings" class="page">
+                <h1>Settings</h1>
+                <br>
+                <div class="cards">
+                    <div class="card_1">
+                        <h2>Edit Profile</h2>
+                        <br>
+
+                        <form>
+
+                            <label>Name:</label>
+
+                            <input type="text" placeholder="Name">
+
+
+                            <br><br>
+
+                            <label>Email:</label>
+
+                            <input type="email" placeholder="Email">
+
+                            <br><br>
+
+                            <label>Phone:</label>
+
+                            <input type="tel" placeholder="Phone Number">
+
+                            <br><br>
+
+
+                            <button type="submit" onclick="alert('Profile Updated')">
+                                Save Changes
+                            </button>
+
+                        </form>
+                    </div>
+                </div>
+
+
+            </section>
+
+            <!-- About Section -->
+
+            <section id="about" class="page">
+
+                <h1>About Mits Student Portal</h1>
+                <br>
+                <br>
+
+                <p>
+                    MITS Student Portal is a web-based student management
+                    system designed to provide students with easy access
+                    to their academic information in one place.
+                </p>
+                <br>
+
+                <p>
+                    This portal allows students to view their profile details,
+                    enrolled courses, attendance records, examination schedules,
+                    and academic results through a simple and user-friendly
+                    dashboard.
+                </p>
+
+            </section>
+
+            <!-- Contact Section -->
+
+            <section id="contact" class="page">
+
+                <div class="cards_1">
+                    <div class="card_2">
+                        <h2>College Information</h2><br>
+                        <p>College Name : Madanapalle Institute of Technology and Science</p>
+                        <pre>📍 Address     : Madanapalle-Kadiri Road
+                         NH-42, Kurabalakota Mandal, madanapalle-
+                         517325
+                         Andhra Pradesh, India
+                </pre>
+                    </div>
+                    <br>
+
+                    <div class="card_1">
+                        <h2>Contact Details</h2><br>
+                        <P>📞 Phone : 9988998898</P>
+                        <p>📧 Email : Support@mits.ac.in</p>
+                        <p>Office Hours : 9:00 Am - 5:00 PM</p>
+                    </div>
+                    <br>
+                    <div class="card_1">
+                        <h2>Send Your Query</h2>
+
+                        <form>
+
+                            <label>Name:</label><br>
+                            <input type="text" placeholder="Enter Name">
+
+                            <br><br>
+
+                            <label>Roll Number:</label><br>
+                            <input type="text" placeholder="Enter Roll Number">
+
+                            <br><br>
+
+                            <label>Email:</label><br>
+                            <input type="email" placeholder="Enter Email">
+
+                            <br><br>
+
+                            <label>Query Type:</label><br>
+
+                            <select>
+                                <option>Attendance Issue</option>
+                                <option>Exam Issue</option>
+                                <option>Result Issue</option>
+                                <option>Technical Support</option>
+                            </select>
+
+                            <br><br>
+
+                            <label>Message:</label><br>
+
+                            <textarea placeholder="Enter Message"></textarea>
+
+                            <br><br>
+
+                            <input type="submit" value="Submit" onclick="alert('Query send successfully')">
+
+                        </form>
+                    </div>
+                </div>
+
+            </section>
+        </main>
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>
